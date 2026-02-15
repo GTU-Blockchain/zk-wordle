@@ -1,4 +1,9 @@
-import { Add } from './Add.js';
-import { AddZkProgram, AddProgramProof } from './AddZkProgram.js';
+import { CommitmentProgram } from './CommitmentProgram.js';
+import { FeedbackProgram } from './FeedbackProgram.js';
+import { WordleStakeGame } from './WordleStakeGame.js';
 
-export { Add, AddZkProgram, AddProgramProof };
+export {
+  CommitmentProgram,
+  FeedbackProgram,
+  WordleStakeGame,
+};
